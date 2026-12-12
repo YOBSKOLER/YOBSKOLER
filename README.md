@@ -13,7 +13,7 @@
 
 </div>
 
-## ⚡ Hiring snapshot
+##  Hiring snapshot
 
 > *The 10-second read.*
 
@@ -30,7 +30,7 @@
 <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
-## 👨🏾‍💻 Who I am
+##  Who I am
 
 <div align="center">
 <img src="./assets/terminal.svg" width="100%" alt="Terminal card: whoami and now.json" />
@@ -44,7 +44,7 @@ In 2026 I completed three internships, shipped an app to production, and learned
 <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
-## 🔢 By the numbers
+##  By the numbers
 
 <div align="center">
 <img src="./assets/numbers.svg" width="100%" alt="3 internships, 1 app in production, 96% test coverage, 2 deployment environments" />
@@ -54,14 +54,14 @@ In 2026 I completed three internships, shipped an app to production, and learned
 <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
-## 🛠️ Tech stack
+##  Tech stack
 
 <div align="center">
 <img src="./assets/skills.svg" width="100%" alt="Technology stack: React, Next.js, Vue, TypeScript, Laravel, Node.js, Python, FastAPI, PostgreSQL, Docker, AWS and more" />
 </div>
 
 <details>
-<summary><b>📋 Everything, by area</b></summary>
+<summary><b> Everything, by area</b></summary>
 
 <br/>
 
@@ -81,7 +81,7 @@ In 2026 I completed three internships, shipped an app to production, and learned
 <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
-## 💼 Experience
+##  Experience
 
 | When | Where | What I shipped |
 |------|-------|----------------|
@@ -93,22 +93,22 @@ In 2026 I completed three internships, shipped an app to production, and learned
 <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
-## 🚀 Featured work
+##  Featured work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📦 Glotelho Delivery
-Delivery operations in one place: orders, deliveries, proof of delivery and an admin interface. **Shipped to production** during my internship.
+###  Glotelho Delivery
+Delivery operations in one place: orders, deliveries, proof of delivery and an admin interface. **Shipped to production** during my internship. [**See it live →**](https://glotelho.cm/)
 
 <img src="https://skillicons.dev/icons?i=laravel,react,mysql&theme=dark" height="36" alt="Laravel, React, MySQL" />
 
 </td>
 <td width="50%" valign="top">
 
-### 🎓 IUT Gate
-A platform to manage academic services, teachers, buildings and users. **I led the project** and built the admin interface.
+###  IUT Gate
+A platform to manage academic services, teachers, buildings and users. **I led the project** and built the admin interface. [**See it live →**](https://iut-dla.com/)
 
 <img src="https://skillicons.dev/icons?i=express,nodejs,postgres,react,tailwind&theme=dark" height="36" alt="Express, Node.js, PostgreSQL, React, Tailwind" />
 
