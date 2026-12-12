@@ -110,7 +110,7 @@ Delivery operations in one place: orders, deliveries, proof of delivery and an a
 ### 🎓 IUT Gate
 A platform to manage academic services, teachers, buildings and users. **I led the project** and built the admin interface.
 
-<img src="https://skillicons.dev/icons?i=express,nodejs,mysql,react,tailwind&theme=dark" height="36" alt="Express, Node.js, MySQL, React, Tailwind" />
+<img src="https://skillicons.dev/icons?i=express,nodejs,postgres,react,tailwind&theme=dark" height="36" alt="Express, Node.js, PostgreSQL, React, Tailwind" />
 
 </td>
 </tr>
